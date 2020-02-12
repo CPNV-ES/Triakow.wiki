@@ -16,7 +16,18 @@
     sudo systemctl status nginx
 ```
 
-## Nginx configuration
+## Nginx
+
+### Apache vs Nginx
+
+Nginx is way faster to serve static files. It is also the market leader for web servers.
+
+If you wish to read more, there are many good articles that you can read:
+- [Nginx' Wikipedia page](https://en.wikipedia.org/wiki/Nginx)
+- [Apache vs Nginx: Practical Considerations, from DigitalOcean](https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations)
+- [Apache Vs NGINX – Which Is The Best Web Server for You?, from ServerGuy](https://serverguy.com/comparison/apache-vs-nginx/)
+
+### Configuration
 
 ```bash
     # Create a folder for the project

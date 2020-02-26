@@ -4,10 +4,9 @@ We support **windows** installation only.
 
 ## IDE
 
-In our team we will use **intellij idea**
-as it's the usual editor for most team member and we are pretty productive in it. 
+Our team chose to work with  **IntelliJ IDEA** because it's a fully fledged IDE that contains most tools we will ever need by default and it's pretty easy to install the few missing. It has one of the best support for code completion and support pretty much any language. Also as it's the usual editor for most team members and we can keep being productive.
 
-Even tough it is a java IDE it support any programming language by just installing plugins.
+Compared to its main competitor, Visual Studio Code, which is open source and could save us money we find that as most tools are developed by the same company they are more consistent with one another in their design and some plugins have a better support behind them.
 
 ### Settings 
 

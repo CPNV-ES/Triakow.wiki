@@ -9,7 +9,7 @@ Welcome to the Triakow wiki!
 
 ### Point 1
 Le menu Trivago détient en premier lieu un lien menant à une page d'authentification.
-La création d'un compte permet d'utiliser les pages présentent dans la liste *Menu* placée à coté de *Se connecter*.
+La création d'un compte permet d'utiliser les pages présentent dans la liste *Menu* placée à coté de *Se connecter*.  
 À l'extrémité droite du menu se trouve une liste déroulante permettant de sélectionner la monnaie souhaitée.
 
 ## Dom tree

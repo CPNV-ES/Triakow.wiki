@@ -15,5 +15,13 @@ La création d'un compte permet d'utiliser les pages présentent dans la liste *
 ### Point 2
 Afin de définir l'identité du site, la page contient le logo de son propriétaire ainsi qu'une phrase de description et une phrase appelant à l'action.
 
+### Point 3
+Cette section de recherche permet de filtrer des résultats en fonction de plusieurs paramètres.
+Le nom d'un hôtel ou d'une destination. Les dates du voyages et le type de chambre souhaitée.
+
+### Point 4
+Ici se trouve l'historique des dernières recherche ainsi que les hôtels/chambres récemments consultées.
+Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifié.
+
 ## Dom tree
 ![RIA1_dom](https://user-images.githubusercontent.com/25158748/74320993-dbaeb000-4d81-11ea-9dfe-5fec0d8d64df.png)

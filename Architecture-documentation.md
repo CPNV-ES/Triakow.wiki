@@ -1,3 +1,3 @@
-# Software dependencies
+# Architecture dependencies
 
-![Software dependencies](https://user-images.githubusercontent.com/12473240/75329834-a5445b00-5880-11ea-9ddf-2ec706ab383e.png)
+![Architecture dependencies](https://user-images.githubusercontent.com/12473240/75331263-b2624980-5882-11ea-9e8f-fffc95463139.png)

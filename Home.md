@@ -12,5 +12,8 @@ Le menu Trivago détient en premier lieu un lien menant à une page d'authentifi
 La création d'un compte permet d'utiliser les pages présentent dans la liste *Menu* placée à coté de *Se connecter*.  
 À l'extrémité droite du menu se trouve une liste déroulante permettant de sélectionner la monnaie souhaitée.
 
+### Point 2
+Afin de définir l'identité du site, la page contient le logo de son propriétaire ainsi qu'une phrase de description et une phrase appelant à l'action.
+
 ## Dom tree
 ![RIA1_dom](https://user-images.githubusercontent.com/25158748/74320993-dbaeb000-4d81-11ea-9dfe-5fec0d8d64df.png)

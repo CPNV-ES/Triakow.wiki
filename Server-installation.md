@@ -11,7 +11,7 @@
     # Install Nginx
     sudo apt install nginx
     # Install Git
-    sudo apt install nginx
+    sudo apt install git
     # Verify Nginx is running
     sudo systemctl status nginx
 ```

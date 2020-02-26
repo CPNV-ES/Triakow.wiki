@@ -8,6 +8,9 @@ Our team chose to work with  **IntelliJ IDEA** because it's a fully fledged IDE 
 
 Compared to its main competitor, Visual Studio Code, which is open source and could save us money we find that as most tools are developed by the same company they are more consistent with one another in their design and some plugins have a better support behind them.
 
+### IDE version
+2019.3.3
+
 ### Settings 
 
 * **Tabs:** 2 paces

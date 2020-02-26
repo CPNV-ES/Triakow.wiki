@@ -25,3 +25,6 @@ Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifi
 
 ## Dom tree
 ![RIA1_dom](https://user-images.githubusercontent.com/25158748/74320993-dbaeb000-4d81-11ea-9dfe-5fec0d8d64df.png)
+
+## Sequence 
+![sequence](https://user-images.githubusercontent.com/25158748/75338874-c1032d80-588f-11ea-92d4-e35b0a1e0f36.png)

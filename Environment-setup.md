@@ -19,8 +19,8 @@ Compared to its main competitor, Visual Studio Code, which is open source and co
  
 * **Default IDE plugins** (JS, CSS, HTML, GIT, NodeJs)
 * **[Grazie ~201.5616.10](https://plugins.jetbrains.com/plugin/12175-grazie)**: for spelling check
-* **Key Promoter X:** to increase team productivity 
-* **Nyan Progress Bar:** to have a good day
+* **[Key Promoter X ~2020.1.1](https://plugins.jetbrains.com/plugin/9792-key-promoter-x):** to increase team productivity 
+* **[Nyan Progress Bar ~1.14](https://plugins.jetbrains.com/plugin/8575-nyan-progress-bar):** to have a good day
 
 ## Environment
 

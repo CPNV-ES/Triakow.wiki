@@ -14,6 +14,12 @@
     sudo apt install git
     # Verify Nginx is running
     sudo systemctl status nginx
+    # Install NodeJS and NPM
+    curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+    sudo apt install build-essential nodejs
+    # Verify they've been installed
+    node --version
+    npm --version
 ```
 
 ## Nginx
@@ -40,13 +46,14 @@ If you wish to read more, there are many good articles that you can read:
 
 Then, open Vim or Nano and write the following configuration in */etc/nginx/sites-available/trivago.conf* :
 ```conf
-# https://www.digitalocean.com/community/tools/nginx#?0.domain=react.actualit.info&0.path=%2Fvar%2Fwww%2Ftrivago&0.document_root=&0.ipv4=&0.https=false&0.php=false&0.fallback_html
 server {
 	listen 80;
 	listen [::]:80;
 
 	server_name react.actualit.info;
-	root /var/www/trivago;
+	root /var/www/Triakow/build;
+
+        index index.html;
 
 	# index.html fallback
 	location / {

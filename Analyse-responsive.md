@@ -3,6 +3,9 @@
 ## Menu
 
 Passé les 980 px le logo disparait de la page
+
+![980](https://user-images.githubusercontent.com/54536712/76397317-27ea1180-637b-11ea-9630-5d354645484e.PNG)
+
 À moins de 980 px, le menu devient un hamburger menu.
 
 ![logo](https://user-images.githubusercontent.com/54536712/74316209-5d4e1000-4d79-11ea-8f0f-2f0717dd8fe1.PNG)
@@ -17,6 +20,7 @@ Il y a maintenant le menu **options** qui possède comme sous-menu **Devise** et
 ## logo
 
 À moins de 980 px, le logo monte à gauche du menu. Du coup changement au niveau du DOM pour le placement du logo.
+
 ![logo](https://user-images.githubusercontent.com/54536712/74316209-5d4e1000-4d79-11ea-8f0f-2f0717dd8fe1.PNG)
 
 ## Texte
@@ -41,4 +45,6 @@ Changement du DOM pour les boutons avec du texte ou des icônes qui disparaissen
 
 ![search_field_moins_25](https://user-images.githubusercontent.com/54536712/74316266-7eaefc00-4d79-11ea-9edf-f1712ef0f11b.PNG)
 
-À moins de 480 px, le champs Chambre se retrouve en dessous d' Arrivé et de Départ
+À moins de 480 px, le champs Chambre se retrouve en dessous d' Arrivé et de Départ.
+
+![480](https://user-images.githubusercontent.com/54536712/76397270-143eab00-637b-11ea-8c6c-92767eaf3439.PNG)

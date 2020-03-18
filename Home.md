@@ -28,3 +28,9 @@ Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifi
 
 ## Sequence 
 ![sequence](https://user-images.githubusercontent.com/25158748/75338874-c1032d80-588f-11ea-92d4-e35b0a1e0f36.png)
+
+# Traduction
+
+## Sequence 
+
+![language_seq](https://user-images.githubusercontent.com/25158748/76947703-4f565680-6906-11ea-8d55-a92bc78d6e26.png)

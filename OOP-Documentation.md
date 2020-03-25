@@ -6,4 +6,4 @@
 
 ## Sequece diagramme
 
-![sequence](https://user-images.githubusercontent.com/25158748/76396924-7519b380-637a-11ea-94c5-161b61f31b89.png)
+![oop_seq](https://user-images.githubusercontent.com/25158748/77527211-09603c00-6e8c-11ea-9e92-000defcdc83e.png)

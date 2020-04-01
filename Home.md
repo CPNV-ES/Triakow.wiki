@@ -5,7 +5,7 @@ Welcome to the Triakow wiki!
 # Trivago 
 
 ## Mockup
-![Trivago Home Page](https://user-images.githubusercontent.com/44669187/75322894-ff8aef00-5873-11ea-91ea-d3d627e8d678.png)
+![Trivago Home Page](https://user-images.githubusercontent.com/44669187/78112042-eb4f8a00-73fd-11ea-8cef-0ca0fffc1a02.png)
 
 ### Point 1
 Le menu Trivago détient en premier lieu un lien menant à une page d'authentification.
@@ -23,14 +23,16 @@ Le nom d'un hôtel ou d'une destination. Les dates du voyages et le type de cham
 Ici se trouve l'historique des dernières recherche ainsi que les hôtels/chambres récemments consultées.
 Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifié.
 
-## Dom tree
-![RIA1_dom](https://user-images.githubusercontent.com/25158748/74320993-dbaeb000-4d81-11ea-9dfe-5fec0d8d64df.png)
+## DOM tree
+![Trivago Home Page DOM Tree](https://user-images.githubusercontent.com/44669187/78112126-0b7f4900-73fe-11ea-84e3-ed53c24ecafb.png)
 
-## Sequence 
-![sequence](https://user-images.githubusercontent.com/25158748/75338874-c1032d80-588f-11ea-92d4-e35b0a1e0f36.png)
-
+## Display Sequence Diagram 
+![Display Squence Diagram](https://user-images.githubusercontent.com/44669187/78112192-294cae00-73fe-11ea-8ac3-44f0b9893555.png)
 # Traduction
 
-## Sequence 
+## Traduction Sequence Diagram
 
-![language_seq](https://user-images.githubusercontent.com/25158748/76947703-4f565680-6906-11ea-8d55-a92bc78d6e26.png)
+![Traduction Sequence Diagram](https://user-images.githubusercontent.com/44669187/78112254-42edf580-73fe-11ea-82c1-94728e7fbcde.png)
+
+## Class Diagram
+![Class Diagram](https://user-images.githubusercontent.com/44669187/78112375-6d3fb300-73fe-11ea-8eb2-f6613206e8aa.png)

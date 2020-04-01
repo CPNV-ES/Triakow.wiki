@@ -60,6 +60,11 @@ server {
 		try_files $uri $uri/ /index.html;
 	}
 
+	location /locales/ {
+                autoindex on;
+        }
+
+
 }
 ```
 

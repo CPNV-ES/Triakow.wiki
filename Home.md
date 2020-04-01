@@ -36,3 +36,6 @@ Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifi
 
 ## Class Diagram
 ![Class Diagram](https://user-images.githubusercontent.com/44669187/78112375-6d3fb300-73fe-11ea-8eb2-f6613206e8aa.png)
+
+## Multi-Device Sequence Diagram
+![multidevicesequencediagram](https://user-images.githubusercontent.com/44669187/78115455-1f797980-7403-11ea-856b-dd255ec37a89.png)

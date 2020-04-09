@@ -27,7 +27,7 @@ Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifi
 ![Trivago Home Page DOM Tree](https://user-images.githubusercontent.com/44669187/78112126-0b7f4900-73fe-11ea-84e3-ed53c24ecafb.png)
 
 ## Display Sequence Diagram 
-![Display Squence Diagram](https://user-images.githubusercontent.com/44669187/78112192-294cae00-73fe-11ea-8ac3-44f0b9893555.png)
+![chargement_oop_seq](https://user-images.githubusercontent.com/25158748/78885907-a78ffc80-7a5d-11ea-90ff-be787b091879.png)
 
 ## Traduction 
 Pour mettre en place l'internationalisation de nos component nous avons utilisé la libraire i18next.

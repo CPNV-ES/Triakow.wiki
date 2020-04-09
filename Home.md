@@ -27,7 +27,7 @@ Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifi
 ![Trivago Home Page DOM Tree](https://user-images.githubusercontent.com/44669187/78112126-0b7f4900-73fe-11ea-84e3-ed53c24ecafb.png)
 
 ## Display Sequence Diagram 
-![chargement_oop_seq](https://user-images.githubusercontent.com/25158748/78885907-a78ffc80-7a5d-11ea-90ff-be787b091879.png)
+![display-sequence-diagram](https://user-images.githubusercontent.com/44669187/78894532-7f0ffe80-7a6d-11ea-9c44-36da0316d792.jpg)
 
 ## Traduction 
 Pour mettre en place l'internationalisation de nos component nous avons utilisé la libraire i18next.
@@ -44,11 +44,10 @@ Au moment de prendre la décision nous avions le choix entre :
 Après une rapide investigation des différentes libraries nous avons décider de partire sur i18next étant donné sa popularité, son plugin de détection de la langue préférée de l'utilisateur, son plugin de chargement des traductions en ajax ansi que ses hooks nous permettant de générer toutes les traductions directement dans le composant ***App*** pour pouvoir limites la dépendances des sous composant a cette librarie. 
 
 ### Sequence Diagram
-![language_seq](https://user-images.githubusercontent.com/25158748/78880518-d013f880-7a55-11ea-92ce-7200428a6ed6.png)
+![sequence-diagram](https://user-images.githubusercontent.com/44669187/78894449-57b93180-7a6d-11ea-9aa5-9b440a8b7ae4.jpg)
 
 ## Class Diagram
-
-![class](https://user-images.githubusercontent.com/25158748/78882087-f175e400-7a57-11ea-9f31-22207e129e81.png)
+![class-diagram](https://user-images.githubusercontent.com/44669187/78894560-8df6b100-7a6d-11ea-984a-f364f92057b6.jpg)
 
 ## Multi-Device Sequence Diagram
 ![multidevicesequencediagram](https://user-images.githubusercontent.com/44669187/78115455-1f797980-7403-11ea-856b-dd255ec37a89.png)

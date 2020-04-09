@@ -32,7 +32,7 @@ Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifi
 
 ## Traduction Sequence Diagram
 
-![Traduction Sequence Diagram](https://user-images.githubusercontent.com/44669187/78112254-42edf580-73fe-11ea-82c1-94728e7fbcde.png)
+![language_seq](https://user-images.githubusercontent.com/25158748/78880303-80353180-7a55-11ea-8858-54ca2dcb1822.png)
 
 ## Class Diagram
 ![Class Diagram](https://user-images.githubusercontent.com/44669187/78112375-6d3fb300-73fe-11ea-8eb2-f6613206e8aa.png)

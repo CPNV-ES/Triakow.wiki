@@ -41,7 +41,7 @@ Au moment de prendre la décision nous avions le choix entre :
 * @lingui/react
 * i18next
 
-Après une rapide investigation des différentes libraries nous avons décider de partire sur i18next étant donné sa popularité, son plugin de détection de la langue préférée de l'utilisateur, son plugin de chargement des traductions en ajax ansi que ses hooks nous permettant de générer toutes les traductions directement dans app pour pouvoir limites la dépendances des sous composant a cette librarie. 
+Après une rapide investigation des différentes libraries nous avons décider de partire sur i18next étant donné sa popularité, son plugin de détection de la langue préférée de l'utilisateur, son plugin de chargement des traductions en ajax ansi que ses hooks nous permettant de générer toutes les traductions directement dans le composant ***App*** pour pouvoir limites la dépendances des sous composant a cette librarie. 
 
 ### Sequence Diagram
 ![language_seq](https://user-images.githubusercontent.com/25158748/78880518-d013f880-7a55-11ea-92ce-7200428a6ed6.png)

@@ -4,4 +4,4 @@
 
 ## Sequece diagramme
 
-![oop_seq](https://user-images.githubusercontent.com/25158748/77527211-09603c00-6e8c-11ea-9e92-000defcdc83e.png)
+![oop-documentation-a-refactor](https://user-images.githubusercontent.com/44669187/78894405-42440780-7a6d-11ea-8c4b-d5318ec659cc.jpg)

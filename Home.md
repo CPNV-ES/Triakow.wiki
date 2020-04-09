@@ -34,7 +34,8 @@ Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifi
 ![language_seq](https://user-images.githubusercontent.com/25158748/78880518-d013f880-7a55-11ea-92ce-7200428a6ed6.png)
 
 ## Class Diagram
-![Class Diagram](https://user-images.githubusercontent.com/44669187/78112375-6d3fb300-73fe-11ea-8eb2-f6613206e8aa.png)
+
+![class](https://user-images.githubusercontent.com/25158748/78882087-f175e400-7a57-11ea-9f31-22207e129e81.png)
 
 ## Multi-Device Sequence Diagram
 ![multidevicesequencediagram](https://user-images.githubusercontent.com/44669187/78115455-1f797980-7403-11ea-856b-dd255ec37a89.png)

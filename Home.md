@@ -29,8 +29,21 @@ Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifi
 ## Display Sequence Diagram 
 ![Display Squence Diagram](https://user-images.githubusercontent.com/44669187/78112192-294cae00-73fe-11ea-8ac3-44f0b9893555.png)
 
-## Traduction Sequence Diagram 
+## Traduction 
+Pour mettre en place l'internationalisation de nos component nous avons utilisé la libraire i18next.
+Pour comprendre son utilisation je vous recommandes de suivre ce rapide tutoriel : [Link](https://react.i18next.com/getting-started)
+ 
+### Pourquoi avoir utilisé i18n next
+Au moment de prendre la décision nous avions le choix entre : 
+* le faire a la main, ce qui est souvent une mauvaise idée pour une multitude de raison
+* react-intl 
+* react-intl-universal
+* @lingui/react
+* i18next
 
+Après une rapide investigation des différentes libraries nous avons décider de partire sur i18next étant donné sa popularité, son plugin de détection de la langue préférée de l'utilisateur, son plugin de chargement des traductions en ajax ansi que ses hooks nous permettant de générer toutes les traductions directement dans app pour pouvoir limites la dépendances des sous composant a cette librarie. 
+
+### Sequence Diagram
 ![language_seq](https://user-images.githubusercontent.com/25158748/78880518-d013f880-7a55-11ea-92ce-7200428a6ed6.png)
 
 ## Class Diagram

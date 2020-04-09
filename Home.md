@@ -28,9 +28,8 @@ Cette fonctionnalité est aussi fonctionnel pour les utilisateurs non-authentifi
 
 ## Display Sequence Diagram 
 ![Display Squence Diagram](https://user-images.githubusercontent.com/44669187/78112192-294cae00-73fe-11ea-8ac3-44f0b9893555.png)
-# Traduction
 
-## Traduction Sequence Diagram
+## Traduction Sequence Diagram 
 
 ![language_seq](https://user-images.githubusercontent.com/25158748/78880518-d013f880-7a55-11ea-92ce-7200428a6ed6.png)
 

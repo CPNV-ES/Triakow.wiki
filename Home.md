@@ -49,7 +49,7 @@ Après une rapide investigation des différentes librairies nous avons décider 
 ## Class Diagram
 ![class-diagram](https://user-images.githubusercontent.com/44669187/78894560-8df6b100-7a6d-11ea-984a-f364f92057b6.jpg)
 
-## Multi-Device Sequence Diagram
+## Multi-Device
 ![multidevicesequencediagram](https://user-images.githubusercontent.com/44669187/78115455-1f797980-7403-11ea-856b-dd255ec37a89.png)
 * Pour déplacer le logo de place de **Headline** à **Navigation** et vice versa, changer de texte dans le **Headline** et le bouton dans le **Search** et pour changer le menu en menu burger dans **Navigation**, nous avons utilisé un **const** pour contenir un **useMediaQuery** où l’on a paramétré la résolution d’affichage avec les **theme.breakpoints** et les **keys**. 
 Ensuite on utilise les **props** pour isoler chaque élément qui doivent bouger, ces éléments sont stockés dans **App**.
